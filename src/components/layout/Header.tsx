@@ -101,12 +101,12 @@ export function Header() {
             <span className="text-accent">Education</span>
           </Link>
 
-          <div className="hidden md:flex md:items-center md:gap-6">
+          <div className="hidden md:flex md:items-center md:gap-4 md:flex-wrap">
             {siteConfig.navigation.map(item => (
               <Link
                 key={item.href}
                 href={item.href}
-                className={cn("text-sm font-medium transition-colors", pathname === item.href ? "text-foreground" : "text-muted-foreground hover:text-foreground")}
+                className={cn("text-sm font-medium transition-colors whitespace-nowrap", pathname === item.href ? "text-foreground" : "text-muted-foreground hover:text-foreground")}
                 aria-current={pathname === item.href ? "page" : undefined}
               >
                 {item.label}

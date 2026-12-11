@@ -5,7 +5,7 @@ import { Search, FileCheck, Plane } from "lucide-react";
 const steps = [
   { number: "01", icon: Search, title: "Discover & Assess", description: "Initial consultation to understand your profile, goals, and options.", details: ["Profile evaluation", "Program matching", "Budget planning", "Timeline creation"] },
   { number: "02", icon: FileCheck, title: "Apply & Secure", description: "Application management — from document preparation to submission and visa processing.", details: ["Document compilation", "Application submission", "Visa guidance", "Interview preparation"] },
-  { number: "03", icon: Plane, title: "Arrive & Thrive", description: "Pre-departure preparation and ongoing settlement support.", details: ["Travel & housing", "Banking & enrollment", "Community access", "Ongoing support"] },
+  { number: "03", icon: Plane, title: "Arrive & Thrive", description: "Pre-departure preparation and settlement support.", details: ["Travel & housing", "Banking & enrollment", "Job search guidance"] },
 ];
 
 export function ProcessSteps() {

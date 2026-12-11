@@ -6,9 +6,9 @@ import Link from "next/link";
 
 const services = [
   { id: "placement", icon: GraduationCap, title: "University Placement", description: "Match with the right German university and program. Application strategy, document preparation, and submission management.", features: ["Program matching", "Document review", "Application submission", "Interview preparation"] },
-  { id: "visa", icon: FileText, title: "Visa & Immigration", description: "Complete visa application support including blocked account setup, health insurance, and embassy appointment guidance.", features: ["Blocked account guidance", "Health insurance selection", "Appointment preparation", "Document checklist"] },
+  { id: "visa", icon: FileText, title: "Visa & Immigration", description: "Visa application support including blocked account setup, health insurance, and embassy appointment guidance.", features: ["Blocked account guidance", "Health insurance selection", "Appointment preparation", "Document checklist"] },
   { id: "preparation", icon: Briefcase, title: "Pre-Departure Preparation", description: "Language course placement, accommodation search, banking setup, and cultural orientation.", features: ["Language courses", "Housing search", "Banking setup", "Cultural orientation"] },
-  { id: "settlement", icon: Heart, title: "Settlement Support", description: "Ongoing support after arrival: residence permit, university enrollment, part-time job search, and community integration.", features: ["Residence permit support", "Enrollment assistance", "Job search guidance", "Community access"] },
+  { id: "settlement", icon: Heart, title: "Settlement Support", description: "Support after arrival: residence permit, university enrollment, and part-time job search.", features: ["Residence permit support", "Enrollment assistance", "Job search guidance"] },
 ];
 
 export function ServicesPreview() {
@@ -18,7 +18,7 @@ export function ServicesPreview() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
           <div>
             <h2 id="services-preview-heading" className="font-heading font-medium text-3xl md:text-4xl mb-2">Our Services</h2>
-            <p className="text-body-lg text-muted-foreground">Comprehensive support for every stage of your German education journey.</p>
+            <p className="text-body-lg text-muted-foreground">Support for every stage of your German education journey.</p>
           </div>
           <Link href="/services" className={cn("inline-flex items-center justify-center gap-2", "h-8 gap-1 px-2.5 border border-border bg-background hover:bg-muted hover:text-foreground rounded-lg text-sm font-medium whitespace-nowrap transition-colors")}>
             View All Services

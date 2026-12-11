@@ -25,7 +25,7 @@ export function Hero() {
             </h1>
 
             <p className="text-body-lg text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              We guide international students through university admission, visa processes, and settlement in Germany.
+              We guide international students through university admission and visa processes for Germany.
             </p>
 
             <div className="pt-4 animate-fade-in-up" style={{ animationDelay: "300ms" }}>
@@ -41,7 +41,7 @@ export function Hero() {
               <div className="absolute inset-0 bg-gradient-to-br from-accent/10 via-transparent to-primary/5 rounded-2xl" />
               <div className="relative h-full w-full bg-white/50 backdrop-blur-sm rounded-2xl border border-border/50 shadow-xl overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1200&q=80"
                   alt="International students on a German university campus"
                   fill
                   className="object-cover"
@@ -51,7 +51,6 @@ export function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" aria-hidden="true" />
                 <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
                   <p className="text-sm uppercase tracking-wider mb-1 opacity-90">International Students in Germany</p>
-                  <p className="text-lg font-medium">400,000+ students from around the world</p>
                   <p className="text-caption opacity-80 mt-2">Source: Destatis 2023</p>
                 </div>
               </div>

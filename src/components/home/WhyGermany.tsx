@@ -27,15 +27,15 @@ export function WhyGermany() {
             <p className="text-body-lg text-muted-foreground">
               Germany combines academic excellence with affordability and career opportunity — making it a top non-English speaking destination for international students.
             </p>
-            <div className="grid sm:grid-cols-2 gap-6">
+            <div className="grid sm:grid-cols-2 gap-8">
               {reasons.map((reason, i) => (
-                <div key={reason.title} className="flex gap-4 p-4 rounded-xl bg-muted/30">
+                <div key={reason.title} className="flex gap-4 p-6 rounded-xl bg-muted/30">
                   <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center" aria-hidden="true">
                     <reason.icon className="h-6 w-6 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-medium mb-1">{reason.title}</h3>
-                    <p className="text-sm text-muted-foreground">{reason.description}</p>
+                    <h3 className="font-medium mb-2">{reason.title}</h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{reason.description}</p>
                   </div>
                 </div>
               ))}
@@ -58,9 +58,6 @@ export function WhyGermany() {
             <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent" aria-hidden="true" />
             <div className="absolute bottom-0 left-0 right-0 p-8">
               <div className="max-w-md">
-                <div className="font-heading font-medium text-3xl md:text-4xl text-foreground mb-4">
-                  400,000+
-                </div>
                 <p className="text-muted-foreground mb-4">International students choose Germany every year</p>
                 <p className="text-caption text-muted-foreground">Source: Destatis 2023</p>
               </div>

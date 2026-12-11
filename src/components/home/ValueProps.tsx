@@ -4,9 +4,9 @@ import { Shield, Globe, Clock } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const valueProps = [
-  { icon: Shield, title: "Trusted Guidance", description: "Experienced consultants navigating German higher education for international students." },
-  { icon: Globe, title: "Global Perspective", description: "Supporting students from diverse educational backgrounds worldwide." },
-  { icon: Clock, title: "End-to-End Support", description: "From university selection to visa approval and settlement." },
+  { icon: Shield, title: "Trusted Guidance", description: "Navigating German higher education for international students." },
+  { icon: Globe, title: "Global Perspective", description: "Supporting students from diverse educational backgrounds." },
+  { icon: Clock, title: "Step-by-Step Support", description: "From university selection to visa and arrival." },
 ];
 
 export function ValueProps() {
