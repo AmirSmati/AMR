@@ -6,5 +6,9 @@ Task 3: complete (commits f034986, tests: pnpm build → PASS)
 Task 4: complete (commits f034986, tests: pnpm build → PASS)
 Task 5: complete (commits f034986, tests: pnpm build → PASS)
 Homepage refinements: complete (commit 0936989, tests: pnpm build → PASS)
+Task 6: complete (commit d0daedd, tests: pnpm build → PASS)
+Task 7: complete (commit d0daedd, tests: pnpm build → PASS)
+Task 8: complete (commit d0daedd, tests: pnpm build → PASS)
+Task 9: complete (commit d0daedd, tests: pnpm build → PASS)
 
-HOMEPAGE REVIEW CHECKPOINT: Ready for browser review at http://localhost:3000
+All 5 pages complete and verified.

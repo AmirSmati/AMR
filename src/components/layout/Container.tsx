@@ -15,7 +15,7 @@ export function Container({ children, size = "md", className }: ContainerProps) 
   }[size];
 
   return (
-    <div className={cn("mx-auto px-container", maxWidth, className)}>
+    <div className={cn("mx-auto px-[var(--space-container)]", maxWidth, className)}>
       {children}
     </div>
   );
