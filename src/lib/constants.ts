@@ -8,4 +8,7 @@ export const siteConfig = {
     { href: "/study-in-germany", label: "Study in Germany" },
     { href: "/contact", label: "Contact" },
   ],
+  contact: {
+    email: "info@amr-education.com",
+  },
 };
