@@ -1,19 +1,19 @@
-import { Hero } from "@/components/home/Hero";
-import { ValueProps } from "@/components/home/ValueProps";
-import { ServicesPreview } from "@/components/home/ServicesPreview";
-import { WhyGermany } from "@/components/home/WhyGermany";
-import { ProcessSteps } from "@/components/home/ProcessSteps";
-import { CTASection } from "@/components/home/CTASection";
+import { Hero } from "@/components/home/Hero"
+import { FounderProof } from "@/components/home/FounderProof"
+import { ServicesWithPricing } from "@/components/home/ServicesWithPricing"
+import { JourneyTimeline } from "@/components/home/JourneyTimeline"
+import { WhyGermany } from "@/components/home/WhyGermany"
+import { SoftCTA } from "@/components/home/SoftCTA"
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <ValueProps />
-      <ServicesPreview />
+      <FounderProof />
+      <ServicesWithPricing />
+      <JourneyTimeline />
       <WhyGermany />
-      <ProcessSteps />
-      <CTASection />
+      <SoftCTA />
     </>
-  );
+  )
 }

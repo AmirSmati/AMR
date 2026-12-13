@@ -1,0 +1,270 @@
+{
+  "title": "Choose the visual world for AMR Education Home",
+  "question": "The roll assigned The Enrollment Certificate. Keep it, take the Provenance Ribbon alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "The Enrollment Certificate",
+      "kicker": "THE ROLL",
+      "lineage": "German university enrollment certificates (Immatrikulationsbescheinigung)",
+      "thesis": "Real student outcomes displayed as official enrollment certificates on a continuous ribbon timeline.",
+      "palette": [
+        "#f5f0e8",
+        "#8b1a1a",
+        "#c9a84c",
+        "#e8e4dc",
+        "#c41e3a"
+      ],
+      "materials": [
+        "laid paper",
+        "embossed seal",
+        "watermark",
+        "red silk ribbon",
+        "stamped DIN type"
+      ],
+      "viewport": "Gallery of framed certificates — founder's own TU Munich admission first — connected by a custody ribbon that runs through services, trust signals, and the consultation CTA.",
+      "risk": "Reads bureaucratic when the ribbon is timid or the certificates lack individual character.",
+      "raised": [
+        {
+          "from": "challenger-provenance-ribbon",
+          "raise": "Custody ribbon connects every certificate as one continuous paper trail."
+        },
+        {
+          "from": "challenger-jackfield",
+          "raise": "Page is one continuous surface — no section breaks."
+        },
+        {
+          "from": "challenger-drum-machine",
+          "raise": "One unbroken timeline as the page's spine."
+        },
+        {
+          "from": "challenger-coiled-tower",
+          "raise": "Visible evidence folds on hover — each certificate shows its supporting docs."
+        },
+        {
+          "from": "challenger-push-pin",
+          "raise": "Founder's certificate anchors the gallery — \"we were you\" proof."
+        },
+        {
+          "from": "challenger-bollywood",
+          "raise": "Importance = scale — outcomes largest, services smaller, trust signals smallest."
+        }
+      ],
+      "comp": ".impeccable/mocks/decision/assigned.webp",
+      "hero": "https://impeccable.style/worlds/cards/posters-covers-sleeves-fillmore-handbill-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/posters-covers-sleeves-fillmore-handbill.webp"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "The Provenance Ribbon",
+      "kicker": "IMPECCABLE'S PICK",
+      "lineage": "Archival provenance ribbons (museum custody lines)",
+      "thesis": "The student's paper trail as a custody ribbon — every document, stamp, gap, and claim in one continuous line.",
+      "palette": [
+        "#f0e8d8",
+        "#c41e3a",
+        "#8a8278",
+        "#5a4f45"
+      ],
+      "materials": [
+        "archival buff paper",
+        "red silk ribbon",
+        "gray unwoven thread (gaps)",
+        "fading ink stamps",
+        "ledger serif small caps"
+      ],
+      "viewport": "One vertical ribbon unrolling — home country docs → translations → visa letter → enrollment → semester ticket → settlement. Each fold opens evidence. Founder's ribbon starts it.",
+      "risk": "Also the direction most runs in this category land on — familiar and effective, but not distinctive.",
+      "comp": ".impeccable/mocks/decision/model-pick.webp"
+    },
+    {
+      "id": "challenger-jackfield",
+      "kind": "challenger",
+      "catalogId": "operate-b-normalled-jackfield",
+      "label": "Jackfield Schedule",
+      "verdict": "declined",
+      "lineage": "Machine-room jackfield normalling schedules",
+      "thesis": "Numbered lanes on black glass with amber link lines — every item tied to its default.",
+      "palette": [
+        "#0a0a0a",
+        "#ffb800",
+        "#ffffff"
+      ],
+      "materials": [
+        "black glass",
+        "amber signal",
+        "condensed grotesque"
+      ],
+      "viewport": "Endless lane grid under fixed legend strip; dark gutters mean nothing spans full width.",
+      "case": "Fuses poorly: machine-room metaphor alien to students; loses on both axes. Total environmental commitment donated to assigned.",
+      "kept": "Total environmental commitment — the page as one continuous surface.",
+      "risk": "Reads operational when the product needs to feel personal.",
+      "comp": ".impeccable/mocks/decision/challenger-jackfield.webp",
+      "hero": "https://impeccable.style/worlds/cards/operate-b-normalled-jackfield-hero.webp"
+    },
+    {
+      "id": "challenger-drum-machine",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-drum-machine-step-row",
+      "label": "Drum Machine Step Row",
+      "verdict": "declined",
+      "lineage": "Early-80s rhythm machine step rows",
+      "thesis": "Sixteen candy-colored step keys under a running chase light — pattern as timeline.",
+      "palette": [
+        "#1a1a1a",
+        "#ff3333",
+        "#ff9900",
+        "#ffff00",
+        "#ffffff"
+      ],
+      "materials": [
+        "charcoal panel",
+        "silkscreen caps",
+        "segmented LED readout"
+      ],
+      "viewport": "Sixteen-step row as the page's one unbroken line; chase light sweeps in tempo.",
+      "case": "Fuses poorly: music gear metaphor doesn't map; loses on both axes. One unbroken timeline donated to assigned.",
+      "kept": "One unbroken timeline as the page's spine.",
+      "risk": "Reads like a sequencer when the product needs to feel like a journey.",
+      "comp": ".impeccable/mocks/decision/challenger-drum-machine.webp",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-drum-machine-step-row-hero.webp"
+    },
+    {
+      "id": "challenger-provenance",
+      "kind": "challenger",
+      "catalogId": "exhibition-museum-curation-provenance-ribbon",
+      "label": "Provenance Ribbon (Catalog)",
+      "verdict": "competitive",
+      "lineage": "Museum custody ribbons",
+      "thesis": "The catalog as a temporal graph: custody, geography, gaps, competing claims.",
+      "palette": [
+        "#f0e8d8",
+        "#c41e3a",
+        "#8a8278",
+        "#5a4f45"
+      ],
+      "materials": [
+        "archival buff",
+        "red silk ribbon",
+        "gray thread",
+        "fading ink"
+      ],
+      "viewport": "Ribbon-led column through dated custody, geographic movement, gaps, and claims.",
+      "case": "Fuses cleanly: student journey maps to provenance; holds narrowly on clarity. Ribbon discipline donated to assigned.",
+      "risk": "Reads archival when the product needs to feel actionable.",
+      "comp": ".impeccable/mocks/decision/challenger-provenance.webp",
+      "hero": "https://impeccable.style/worlds/cards/exhibition-museum-curation-provenance-ribbon-hero.webp"
+    },
+    {
+      "id": "challenger-coiled-tower",
+      "kind": "challenger",
+      "catalogId": "clay-ceramics-fracture-coiled-earth-tower",
+      "label": "Coiled Earth Tower",
+      "verdict": "declined",
+      "lineage": "Monumental coiled ceramic towers",
+      "thesis": "Broad clay ropes circle upward — each thumb-smoothed seam catching different light.",
+      "palette": [
+        "#8b4513",
+        "#5d3a1a",
+        "#ffffff",
+        "#2d1b0e"
+      ],
+      "materials": [
+        "raw terracotta",
+        "slip-white seams",
+        "damp dark clay"
+      ],
+      "viewport": "Rise through courses while local joins and silhouette remain connected.",
+      "case": "Fuses poorly: ceramics metaphor distant; loses on both axes. Visible construction layers donated to assigned.",
+      "kept": "Visible construction layers — services build on each other visibly.",
+      "risk": "Reads sculptural when the product needs to feel documentary.",
+      "comp": ".impeccable/mocks/decision/challenger-coiled-tower.webp",
+      "hero": "https://impeccable.style/worlds/cards/clay-ceramics-fracture-coiled-earth-tower-hero.webp"
+    },
+    {
+      "id": "challenger-push-pin",
+      "kind": "challenger",
+      "catalogId": "brand-identity-canon-push-pin-poster",
+      "label": "Push Pin Poster",
+      "verdict": "declined",
+      "lineage": "Push Pin Studios posters (1960s-70s)",
+      "thesis": "Victorian/nouveau contours revived in flat candy color — silhouette with ribboned hair.",
+      "palette": [
+        "#f5f0e8",
+        "#ff69b4",
+        "#00ffff",
+        "#ffd700",
+        "#ba55d3",
+        "#000000"
+      ],
+      "materials": [
+        "cream poster stock",
+        "flat candy fills",
+        "hand-drawn slab display"
+      ],
+      "viewport": "One emblematic silhouette anchors each section; vignettes orbit it.",
+      "case": "Fuses poorly: poster culture familiar but flat fills lose document gravity. Anchoring silhouette donated to assigned.",
+      "kept": "One anchoring silhouette (founder) with orbiting proof.",
+      "risk": "Reads illustrative when the product needs to feel evidentiary.",
+      "comp": ".impeccable/mocks/decision/challenger-push-pin.webp",
+      "hero": "https://impeccable.style/worlds/cards/brand-identity-canon-push-pin-poster-hero.webp"
+    },
+    {
+      "id": "challenger-bollywood",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-bollywood-painted-poster",
+      "label": "Bollywood Painted Poster",
+      "verdict": "declined",
+      "lineage": "Hand-painted Bombay film posters",
+      "thesis": "Heroes airbrushed at impossible scale — scenes montaged, bilingual display with outlines.",
+      "palette": [
+        "#dc143c",
+        "#ffd700",
+        "#4b0082",
+        "#ff4500",
+        "#1e3a5f"
+      ],
+      "materials": [
+        "airbrushed crimson/gold",
+        "ochre face glow",
+        "chrome yellow with red outline"
+      ],
+      "viewport": "Giant portrait anchors; vignettes orbit; enter section through painted vignette.",
+      "case": "Fuses poorly: Bollywood aesthetic culturally specific; loses on both axes. Importance = scale donated to assigned.",
+      "kept": "Importance = scale — outcomes largest, services smaller, trust signals smallest.",
+      "risk": "Reads spectacular when the product needs to feel credible.",
+      "comp": ".impeccable/mocks/decision/challenger-bollywood.webp",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-bollywood-painted-poster-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "comp",
+    "toggle": true
+  },
+  "canonCard": {
+    "kind": "canon",
+    "label": "The Category Standard",
+    "thesis": "What this category ships, executed impeccably.",
+    "palette": [
+      "#ffffff",
+      "#111827",
+      "#2563eb"
+    ],
+    "materials": [
+      "clean grid",
+      "product photography"
+    ],
+    "viewport": "The arrangement a visitor expects, at full craft.",
+    "risk": "Indistinguishable from the competition by design.",
+    "comp": ".impeccable/mocks/decision/canon.webp"
+  },
+  "steer": true
+}
